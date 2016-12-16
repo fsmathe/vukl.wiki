@@ -3,7 +3,7 @@
 * Im Ordner „schemes“ gibt es verschiedene Schemata, nach denen ausgewertet wird. Durch ein Schema kann man beispielsweise angeben, in welcher Reihenfolge Fragen ausgewertet werden sollen oder ob man bei einer Frage filtern will (siehe _Neue Fragebögen im VUKL_)
 * Im Folgenden gehen wir davon aus, dass „umfrageschema“ das Schema ist, in dem alle Fragen drin stehen und nicht nach verschiedenen Studiengängen o. Ä. aufgetrennt wird. Einzig nach den Übungsleitern ist bereits aufgetrennt.
 
-## Ablauf bei Vorlesungsumfrage
+## Ablauf zur Erstellung des Aushangs
 Dann ist das Vorgehen wie folgt:
 
 1. Dateien im csv-Format aus dem EvaSys exportieren und im Ordner …/VUKL/csv abspeichern. Zum Exportieren im EvaSys als Teilbereichsadministrator links _Datenexport_ anklicken. Oben müssen nun _Rohdaten_ und _csv_ ausgewählt sein. Dann wählt man wie üblich _Mathematik_, aktuelles Semester, _Vorlesung_, einen Fragebogentyp und alle Vorlesungen, zu denen man eine Umfrage mit diesem Fragebogen hat (per STRG-Taste kann man mehrere Umfragen markieren). Dann klickt man auf _Abrufen_ und speichert die Datei ordnungsgemäß. Intelligenterweise steht im Dateinamen sogar, um welchen Fragebogen es sich handelt. Um sich später die Arbeit etwas zu vereinfachen, kann man die Dateinamen, sobald die Dateien im Ordner …/VUKL/csv abgespeichert sind, verkürzen (dabei sollte klar bleiben, um welchen Fragebogentyp und welche Sprache es sich handelt!).
